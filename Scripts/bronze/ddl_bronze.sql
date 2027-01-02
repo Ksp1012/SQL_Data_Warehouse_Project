@@ -32,7 +32,6 @@ CREATE TABLE IF NOT EXISTS bronze.crm_prd_info(
 	prd_end_dt DATE 
 );
 
-DROP TABLE bronze.crm_sales_details;
 
 CREATE TABLE IF NOT EXISTS bronze.crm_sales_details(
 	sls_ord_num VARCHAR(50),
